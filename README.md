@@ -3,7 +3,7 @@
 Landing page didática com vídeo (Canva), formulário (Google Forms), PDF e LGPD.
 
 ## Link público do projeto
-https://Randomamn.github.io/projeto-mobilidade/
+https://Randomamn.github.io/projeto-canva/
 
 ## Estrutura
 - index.html
